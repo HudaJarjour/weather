@@ -1,17 +1,17 @@
 {
   "files": {
-    "main.css": "/weather/static/css/main.34536429.css",
-    "main.js": "/weather/static/js/main.5c451fdc.js",
+    "main.css": "/weather/static/css/main.7e070d5f.css",
+    "main.js": "/weather/static/js/main.a4b636b1.js",
     "static/js/453.159e3252.chunk.js": "/weather/static/js/453.159e3252.chunk.js",
     "static/media/IBMPlexSansArabic-Light.ttf": "/weather/static/media/IBMPlexSansArabic-Light.a14e6a6c8c5f758ae965.ttf",
     "static/media/logo.svg": "/weather/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
     "index.html": "/weather/index.html",
-    "main.34536429.css.map": "/weather/static/css/main.34536429.css.map",
-    "main.5c451fdc.js.map": "/weather/static/js/main.5c451fdc.js.map",
+    "main.7e070d5f.css.map": "/weather/static/css/main.7e070d5f.css.map",
+    "main.a4b636b1.js.map": "/weather/static/js/main.a4b636b1.js.map",
     "453.159e3252.chunk.js.map": "/weather/static/js/453.159e3252.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.34536429.css",
-    "static/js/main.5c451fdc.js"
+    "static/css/main.7e070d5f.css",
+    "static/js/main.a4b636b1.js"
   ]
 }
